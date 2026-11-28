@@ -1,3 +1,5 @@
+[![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=l23212186-ops/Proyecto-Final-MSFP)
+
 # Proyecto Final — Modelado Dinámico Electro-Hidráulico del Vaciamiento Gástrico y del Síndrome de Dumping
 
 Repositorio académico del **Proyecto Final** de la asignatura **Modelado de Sistemas Fisiológicos (IBF-1020)**, correspondiente al programa de **Ingeniería Biomédica** del Tecnológico Nacional de México / Instituto Tecnológico de Tijuana. Este proyecto integra la caracterización fisiopatológica del vaciamiento gástrico rápido (**síndrome de dumping**), su analogía con una **red eléctrica escalera paso-bajos de tercer orden (**$R_1$**-**$L$**-**$C_1$**-**$R_2$**-**$C_2$**)**, el análisis temporal, de estabilidad y de error en estado estacionario, el diseño y sintonización de un **controlador PIDF** en lazo cerrado, la simulación computacional *in silico* en MATLAB/Simulink, Simscape Electrical y Python, así como la verificación cruzada de resultados.
