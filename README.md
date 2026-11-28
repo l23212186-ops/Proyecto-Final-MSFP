@@ -502,7 +502,7 @@ La incorporación de un controlador **PIDF** en lazo cerrado ($k_P = 28.6875$, $
 ├── Caso_python.pdf                  # Gráfica comparativa generada en Python
 ├── Controlador PID.jpg              # Evidencia de sintonización en PID Tuner (Simulink)
 ├── Diagrama fisiologico_2.jpg       # Diagrama anatómico-funcional elaborado en BioRender
-├── Ensayo_grafico.pdf               # Ensayo gráfico de divulgación del proyecto
+├── Proyecto_msf.pdf               # Ensayo gráfico de divulgación del proyecto
 ├── sistema.slx                      # Modelo en Simulink y Simscape Electrical
 ├── proyecto_msf.mlx                 # Cuaderno computacional en MATLAB
 └── proyecto_msf.py                  # Script de simulación independiente en Python
