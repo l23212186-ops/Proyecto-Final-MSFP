@@ -1,0 +1,31 @@
+# This CITATION.cff file was generated with cffinit.
+# Visit https://bit.ly/cffinit to generate yours today!
+
+cff-version: 1.2.0
+title: >-
+  Proyecto Final — Modelado Dinámico Electro-Hidráulico del
+  Vaciamiento Gástrico y del Síndrome de Dumping
+message: >-
+  If you use this software, please cite it using the
+  metadata from this file.
+type: software
+authors:
+  - given-names: Christian
+    family-names: Cid Pacheco
+  - given-names: Gael Sebastian
+    family-names: Andrade Arellano
+  - given-names: Pedro Damian
+    family-names: Martinez Lozano
+repository-code: 'https://github.com/l23212186-ops/Proyecto-Final-MSFP'
+keywords:
+  - sistema gastrointestinal
+  - síndrome de dumping
+  - circuito RLC de tercer orden
+  - función de transferencia
+  - controlador PID
+  - MATLAB
+  - Simulink
+  - Python
+license: BSD-2-Clause
+version: '1.0'
+date-released: '2026-11-27'
