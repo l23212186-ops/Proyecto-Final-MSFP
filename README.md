@@ -411,7 +411,7 @@ En las simulaciones generadas tanto en MATLAB/Simulink (`Caso_matlab.pdf`) como 
 
 El diagrama fisiológico elaborado en **BioRender.com** ilustra la correspondencia anatómica y funcional entre cada segmento del tracto gastroduodenal y los parámetros del circuito equivalente en los escenarios Control y Caso:
 
-![Diagrama fisiológico del vaciamiento gástrico y síndrome de dumping](Diagrama%20fisiologico.jpg)
+![Diagrama fisiológico del vaciamiento gástrico y síndrome de dumping](Diagrama%20fisiologico.png)
 
 * **Ingesta / Bolo alimenticio —** $V_e(t)$**:** Carga ingerida (presión/volumen o carga osmótica inicial).
 
